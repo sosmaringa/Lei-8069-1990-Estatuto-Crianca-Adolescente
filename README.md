@@ -1,5 +1,7 @@
 # Lei nº 8.069, de 1990 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 8.069, de 13 de julho de 1990 (dispõe sobre o Estatuto da Criança e do Adolescente e dá outras providências) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-8069-1990-Estatuto-Crianca-Adolescente/
